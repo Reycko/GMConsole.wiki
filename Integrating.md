@@ -19,6 +19,11 @@ GMConsole has a function called `con_log()`. You can use it in your code using t
 con_log(obj_gmconsole.con.enum.logtype.debug, x);
 // Or also like this, if you have set up the `gmc` macro (see gmconsole_init):
 con_log(gmc.con.enum.logtype.debug, x);
+
+// Another way would be to define the enum as a variable and use it (not recommended)
+globalvar con_logtype;
+con_logtype = obj_gmconsole.con.enum.logtype;
+con_log(con_logtype.debug, x);
 ```
 Your object's X position now prints to the console every frame.  
 The 4 log types in the enum are:  
