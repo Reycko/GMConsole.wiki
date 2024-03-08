@@ -67,6 +67,6 @@ function con_user_console_commands()
 }
 ```
 
-<span style="color:yellow;"><img src="raw.github.com/Reycko/GMConsole/stable/datafiles/wiki/img/emoji/information.png" alt="[Information]" width=20px/>con_add_command() returns true if your command was successfully added, and false if it wasn't.\*  
+<span style="color:yellow;"><img src="https://raw.github.com/Reycko/GMConsole/stable/datafiles/wiki/img/emoji/information.png" alt="[Information]" width=20px/>con_add_command() returns true if your command was successfully added, and false if it wasn't.\*  
 \* This does **not** mean that your command will work, but that the console will recognize it.
 </span>  
