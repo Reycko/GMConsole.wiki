@@ -63,7 +63,7 @@ function con_user_console_commands()
 	
 		//If you didn't already know, you can make strings like below to get the equivalent of Python f-strings 
 		//or JavaScript template literals (However JS template literals use ${} as format instead of {})
-		if (_arg_count >= 2 && con_arg_valid(_args, 1)) { _ret = $"\nThe sum of the optional number and 7 is {string(_args[2] + 7)}"; }
+		if (_arg_count >= 2 && con_arg_valid(_args, 2)) { _ret = $"\nThe sum of the optional number and 7 is {string(_args[2] + 7)}"; }
 		
 		return _ret;
 	});
